@@ -7,10 +7,10 @@ The Expense Reimbursement API will manage the process of reimbursing employees f
 ## Requirements
 
 1. Use three tier design architecture.
-2. Data is stored in a database using amazon web services.
+2. Data is stored in a database. 
 3. All tables need to be in 3rd Normal Form.
 4. Must use javalin on middle tier
-5. Must use JUnit test on the service class(s) and Postman to test endpoints.
+5. Must use JUnit test on the service class(s) and Postman or Swagger to test endpoints.
 6. Must use JDBC to talk to database.
 7. Logging must be implemented with Log4j and not by java.
 
@@ -20,7 +20,7 @@ Stretch Goal (Optional requirements)
 
 - Users can upload a document or image of their receipt when submitting reimbursements.
 
-- Have front end written in HTML, CSS, and JS
+- Have front end written in HTML, CSS, and JS or some other front end framework or library such as React or Angular
 
 ## User Stories
 
